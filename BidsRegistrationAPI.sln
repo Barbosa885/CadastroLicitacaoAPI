@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36221.1 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BidsRegistrationAPI", "BidsRegistrationAPI.csproj", "{55770ABE-A4C0-4296-B56D-68CCA6399385}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{55770ABE-A4C0-4296-B56D-68CCA6399385}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{55770ABE-A4C0-4296-B56D-68CCA6399385}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{55770ABE-A4C0-4296-B56D-68CCA6399385}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{55770ABE-A4C0-4296-B56D-68CCA6399385}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {9BBDBB4C-A25E-4C85-8CE2-78C491139BB7}
+	EndGlobalSection
+EndGlobal
